@@ -225,3 +225,6 @@ notebooks/
 
 # heavy data
 raw_data/
+
+# macOS system files
+.DS_Store
