@@ -27,7 +27,7 @@ d_path = os.path.join(ROOT_PATH, 'models/dummy/dummy.wav')
 async def lifespan(app):
     d_features = preprocess_yamnet(d_path) # features are a np-array
     d_features = d_features.reshape(1,1024)
-    dummy_model = load_model('y_model_fan_2d_k12.keras'))
+    dummy_model = load_model('y_model_fan_2d_k12.keras')
     dummy_model.predict(d_features)
     yield
 
