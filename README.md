@@ -1,4 +1,3 @@
-# aerosound
 # AeroSound — Industrial Acoustic Anomaly Detection
 
 ## Overview
